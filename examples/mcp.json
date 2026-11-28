@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "ghunt-email-osint": {
+      "url": "https://mcp.apify.com?tools=anshumanatrey/ghunt-email-osint",
+      "headers": {
+        "Authorization": "Bearer <YOUR_APIFY_TOKEN>"
+      }
+    }
+  }
+}

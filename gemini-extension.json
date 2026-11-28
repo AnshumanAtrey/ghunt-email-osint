@@ -1,0 +1,21 @@
+{
+  "name": "ghunt-email-osint",
+  "version": "1.0.0",
+  "description": "Reverse a Gmail or any email to its public Google Account with GHunt: name, photo, Gaia ID, Google services, Maps reviews, public Calendar. BYOK.",
+  "mcpServers": {
+    "ghunt-email-osint": {
+      "httpUrl": "https://mcp.apify.com?tools=anshumanatrey/ghunt-email-osint",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Apify API token",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true,
+      "description": "From Apify Console, Settings, API & Integrations. Runs bill to this account."
+    }
+  ]
+}
