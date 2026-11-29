@@ -1,0 +1,13 @@
+{
+  "name": "ghunt-email-osint",
+  "displayName": "GHunt Email OSINT - Find the Google Account Behind a Gmail",
+  "description": "Reverse a Gmail or any email to its public Google Account with GHunt: name, photo, Gaia ID, Google services, Maps reviews, public Calendar. BYOK.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "homepage": "https://apify.com/anshumanatrey/ghunt-email-osint",
+  "repository": "https://github.com/AnshumanAtrey/ghunt-email-osint",
+  "license": "MIT"
+}

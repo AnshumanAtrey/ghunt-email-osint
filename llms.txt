@@ -8,9 +8,27 @@ Give it an email, or a list of up to 30, plus a Google auth token the user suppl
 
 ## Use it from an AI assistant
 
-- Claude Code: claude mcp add --transport http ghunt-email-osint "https://mcp.apify.com?tools=anshumanatrey/ghunt-email-osint", then /mcp to sign in to Apify.
+1. A free Apify account ($5 of free usage every month, no card): https://apify.com/anshumanatrey/ghunt-email-osint?fpr=free-access (referral link)
+2. Connect it, signed in with that same account:
+- Claude (claude.ai and the desktop app): https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GHunt%20Email%20OSINT&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fghunt-email-osint (or Customize > Connectors > Add > Add custom connector > paste the MCP URL).
+- The whole OSINT kit (Holehe, Maigret, GHunt, PhoneInfoga, UPI ID OSINT, theHarvester) as one connector: https://mcp.apify.com?tools=anshumanatrey/holehe-email-osint,anshumanatrey/maigret-username-search,anshumanatrey/ghunt-email-osint,anshumanatrey/phoneinfoga-phone-osint,anshumanatrey/upi-id-osint,anshumanatrey/theharvester-osint (Claude: https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=OSINT%20Kit&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fholehe-email-osint%2Canshumanatrey%2Fmaigret-username-search%2Canshumanatrey%2Fghunt-email-osint%2Canshumanatrey%2Fphoneinfoga-phone-osint%2Canshumanatrey%2Fupi-id-osint%2Canshumanatrey%2Ftheharvester-osint)
+- Cursor: https://cursor.com/en/install-mcp?name=ghunt-email-osint&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20%2FdG9vbHM9YW5zaHVtYW5hdHJleS9naHVudC1lbWFpbC1vc2ludCJ9
+- LM Studio: https://lmstudio.ai/install-mcp?name=ghunt-email-osint&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20%2FdG9vbHM9YW5zaHVtYW5hdHJleS9naHVudC1lbWFpbC1vc2ludCJ9
+- Kiro: https://kiro.dev/launch/mcp/add?name=ghunt-email-osint&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fghunt-email-osint%22%7D
+- Claude Code: /plugin install ghunt-email-osint --marketplace AnshumanAtrey/ghunt-email-osint (the tool plus a skill with the plan), or claude mcp add --transport http ghunt-email-osint "https://mcp.apify.com?tools=anshumanatrey/ghunt-email-osint"; then /mcp to sign in.
 - Codex: codex mcp add ghunt-email-osint --url "https://mcp.apify.com?tools=anshumanatrey/ghunt-email-osint", then codex mcp login ghunt-email-osint.
+- VS Code: code --add-mcp '{"name":"ghunt-email-osint","type":"http","url":"https://mcp.apify.com?tools=anshumanatrey/ghunt-email-osint"}'
+- Gemini CLI: gemini extensions install https://github.com/AnshumanAtrey/ghunt-email-osint
+- ChatGPT: Plugins > Add > Add custom MCP server > paste the MCP URL, OAuth > tick "I understand" > Create as a plugin > sign in to Apify (a work account may need its admin to allow custom servers).
+- Perplexity: Computer > Plugins > Add custom > Import plugin from GitHub > paste https://github.com/AnshumanAtrey/ghunt-email-osint > sign in to Apify.
 - Any other MCP client: https://mcp.apify.com?tools=anshumanatrey/ghunt-email-osint, signed in with Apify or Authorization: Bearer <APIFY_TOKEN>.
+- Apify AI or Apify's MCP server: ask for anshumanatrey/ghunt-email-osint by its ID.
+3. A prompt that works:
+
+   Find the Google account behind a Gmail address with GHunt Email OSINT (anshumanatrey/ghunt-email-osint).
+   1. Ask me for the email addresses, and for my GHunt auth token, which the run needs. Confirm the list.
+   2. Run ONE lookup with all the emails together. No test runs, no repeats.
+   3. Fetch every result the run returns and show it all: for each email, the Google account ID, name, photo, last profile edit, Maps reviews and photos, and any other public Google data found.
 
 ## The one thing to tell the user first: the token (BYOK)
 
@@ -51,6 +69,6 @@ Anshuman Atrey (github.com/AnshumanAtrey). Fastest contact: LinkedIn DM linkedin
 
 ## Links
 
-- Apify Store: https://apify.com/anshumanatrey/ghunt-email-osint
+- Apify Store: https://apify.com/anshumanatrey/ghunt-email-osint?fpr=free-access
 - Upstream: https://github.com/mxrch/GHunt (AGPL-3.0, by @mxrch)
 - Token extension: https://github.com/mxrch/ghunt_companion

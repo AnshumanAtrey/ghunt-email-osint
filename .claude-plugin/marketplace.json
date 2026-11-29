@@ -1,0 +1,14 @@
+{
+  "name": "ghunt-email-osint",
+  "owner": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "plugins": [
+    {
+      "name": "ghunt-email-osint",
+      "source": "./",
+      "description": "Reverse a Gmail or any email to its public Google Account with GHunt: name, photo, Gaia ID, Google services, Maps reviews, public Calendar. BYOK."
+    }
+  ]
+}
